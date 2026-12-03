@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Khám pha | nghệ thuật & Văn hóa</title>
+    <style>
+         .content_head{
+            width:1500px;
+            height:100px;
+            background: linear-gradient(150deg, rgb(18, 130, 5), rgb(3, 150, 12), rgb(119, 221, 3));
+            margin-top: -20px;
+            border-radius: 10px;
+            display: flex;
+            box-shadow: rgb(0 , 0, 0, 0.6) 0 5px 20px;
+        }
+        .Logo_web{
+            width:400px;
+            height:70px;
+            background: linear-gradient(150deg, rgb(248, 0, 0), rgb(229, 106, 6), rgb(199, 139, 1));
+            margin-top: 17px;
+            margin-left: 20px;
+            border: 2px solid black;
+            border-radius: 2px 10px 2px 10px;
+            box-shadow: rgb(0 , 0, 0, 0.6) 0 5px 10px;
+            display: flex;
+
+        }
+        .Logo_web h1{
+            color:rgb(239, 228, 19);    
+            margin-left: 15px;
+            margin-top:20px;
+
+        }
+        .Logo_web p{
+            color:rgb(3, 3, 0);
+            font-size: 15px;
+            margin-top: 40px;
+        }
+        .Logo_web h2{
+            color:rgb(255, 255, 255);
+            background: linear-gradient(90deg, #ff416c, #ff4b2b, #1fa2ff, #12d8fa);
+            margin-top: 23px;
+            border-radius: 20px;
+            font-size: 30px;
+            margin-left: 5px;
+        }
+        .page_content{
+            width:900px;
+            height:70px;
+            background: rgb(49, 93, 2);
+            margin-top: 20px;
+            margin-left: 90px;
+            border-radius: 20px;
+            box-shadow: rgb(24, 22, 22) 0 4px 20px;
+            display: flex;
+           
+        }
+        .page_content button{
+            width:150px;
+            height:50px;
+            margin: 20px;
+            margin-top: 10px;
+            border-radius: 20px;
+            border: none;
+            background: rgb(43, 73, 8);
+            border-bottom: 2px solid #fff;
+            cursor: pointer;
+            transition: 0.5s;
+            
+            
+
+
+        }
+        .page_content button:hover{
+            box-shadow: rgba(244, 224, 5, 0.6) 0 5px 10px;
+        }
+        .page_content button a{
+            color:white;
+            text-decoration: white;
+            font-size: 20px;
+            transition: 0.5s;
+            
+
+        }
+        .page_content button :hover {
+            
+            color:antiquewhite;
+
+        }
+        .bophim_ten{
+            width:200px;
+            height:50px;
+            background: linear-gradient(150deg, rgb(18, 118, 12), rgb(18, 126, 63));
+            border-radius: 20px;
+            margin-left: 600px;
+            color:white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            box-shadow: rgb(24, 22, 22) 0 10px 15px;
+            text-align: center;
+            
+
+        }
+         .bophim_ten h1{
+            padding-top:6px;
+            
+         }
+        .khampha_text{
+            width:200px;
+            height:50px;
+            background: linear-gradient(150deg, rgb(29, 119, 15), rgb(38, 139, 54));
+            color:white;
+            border-radius: 20px;
+            box-shadow: rgb(0, 0,0,0.6) 0 10px 15px;
+            margin-left: 600px;
+            text-align: center;
+        }
+        .khampha_text h1{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            padding-top: 6px;
+            
+        }
+        .gioithieu_website{
+            width:800px;
+            height: 300px;
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 20px;
+            margin-left:350px;
+            box-shadow: rgb(9, 132, 255) 0 15px 20px;
+            display: flex;
+            
+            margin-top: 20px;
+        }
+        .gioithieu_website h2{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color:white;
+            display: flex;
+            margin-left: 50px;
+            padding-top: 10px;
+
+        }
+        .nghethuat{
+            width:300px;
+            height:40px;
+            background: linear-gradient(150deg, rgb(17, 70, 215), rgb(143, 15, 198));
+            border-radius: 20px;
+            box-shadow: rgb(255, 255, 255, 0.6) 0 10px 15px;
+            color:white;
+            text-align: center;
+            margin-top: 30px;
+            margin-left: 20px;
+        }
+        .nghethuat h1{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-top: -3px;
+          
+        }
+        .gioithieu_website p{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 20px;
+            color:white;
+            margin-top: 40px;
+
+        }
+        .văn_hóa{
+            width:250px;
+            height:40px;
+            background: linear-gradient(150deg, rgb(7, 126, 49), rgb(216, 147, 9));
+            border-radius: 20px;
+            color:white;
+            box-shadow: rgb(255, 255, 255, 0.6) 0 10px 15px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .văn_hóa h1{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-top: 3px;
+        }
+        
+        .vănbản p{
+            display: flex;
+            flex-direction: column;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 30px;
+            margin-top: 120px;
+            width:700px;
+
+            margin-left: -400px;
+
+        }
+        .content_body_city{
+            width:98%;
+            height:700px;
+            display: flex;
+        }
+        .capitan{
+            width:400px;
+            height:500px;
+            text-align: center;
+            
+            overflow: hidden;
+            margin-top: 80px;
+            margin-left: 100px;
+            border-radius: 10px;
+            box-shadow: rgb(0, 0,0, 0.5)0 10px 15px;
+
+        }
+        .capitan h1{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color:#ccc;
+
+        }
+        .capitan p{
+            font-size: 20px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+        }
+        
+        .img_capitan{
+            display: flex;
+            width:200px;
+            height:250px;
+            margin-left: 30px;
+            border-radius: 10px;
+
+        }
+        .img_capitan img{
+            border-radius: 10px;
+            transition: 0.4s;
+        }
+        .img_capitan img:hover{
+            transform: scale(1.1);
+        }
+        .bg_capitan{
+            width: 100%;
+            height:1600px;
+            background: rgba(0, 0, 0, 0.6);
+            margin-top: -1600px;
+            display: flex;
+
+           
+            z-index: 2;
+            position: relative;
+            text-align: center;
+            justify-content: center;
+        }
+        .card_capitan{
+            margin-top: 900px;
+        }
+        .card_capitan img{
+            width:900px;
+            height:600px;
+
+        }
+        .close_bg_capitan{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            border: none;
+            background: black;
+            color:white;
+            transition: 0.4s;
+            display: flex;
+            text-align: center;
+            justify-self: center;
+            justify-content: center;
+            
+            
+
+        }
+        .close_bg_capitan i{
+            font-size: 20px;
+            padding-top: 8px;
+        }
+        .close_bg_capitan:hover{
+            transform: scale(1.1);
+        }
+        .bg_capitan.hide_capitan{
+            visibility: hidden;
+            opacity: 0;
+        }
+        .hochiminh{
+            width:400px;
+            height:500px;
+            text-align: center;
+            
+            overflow: hidden;
+            margin-top: 80px;
+            margin-left: 100px;
+            border-radius: 10px;
+            box-shadow: rgb(0, 0,0, 0.5)0 10px 15px;
+
+        }
+        .hochiminh h1{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color:#ccc;
+
+        }
+        .hochiminh p{
+            font-size: 20px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+        }
+        
+        .img_hochiminh{
+            display: flex;
+            width:200px;
+            height:250px;
+            margin-left: 20px;
+            border-radius: 10px;
+
+        }
+        .img_hochiminh img{
+            border-radius: 10px;
+            transition: 0.4s;
+        }
+        .img_hochiminh img:hover{
+            transform: scale(1.1);
+        }
+        .bg_hochiminh{
+            width: 100%;
+            height:1600px;
+            background: rgba(0, 0, 0, 0.6);
+            margin-top: -1600px;
+            display: flex;
+
+           
+            z-index: 2;
+            position: relative;
+            text-align: center;
+            justify-content: center;
+        }
+        .card_hochiminh{
+            margin-top: 900px;
+        }
+        
+        .close_bg_hochiminh{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            border: none;
+            background: black;
+            color:white;
+            transition: 0.4s;
+            display: flex;
+            text-align: center;
+            justify-self: center;
+            justify-content: center;
+            
+            
+
+        }
+        .card_hochiminh img{
+            width:900px;
+            height:600px;
+
+        }
+        .close_bg_hochiminh i{
+            font-size: 20px;
+            padding-top: 8px;
+        }
+        .close_bg_hochiminh:hover{
+            transform: scale(1.1);
+        }
+        .bg_hochiminh.hide_hochiminh{
+            visibility: hidden;
+            opacity: 0;
+        }
+        .trunguong{
+            width:400px;
+            height:500px;
+            text-align: center;
+            
+            overflow: hidden;
+            margin-top: 80px;
+            margin-left: 100px;
+            border-radius: 10px;
+            box-shadow: rgb(0, 0,0, 0.5)0 10px 15px;
+
+        }
+        .trunguong h1{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color:#ccc;
+            font-size: 20px;
+
+        }
+        .trunguong li{
+            font-size: 20px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+        }
+        
+        .img_trunguong{
+            display: flex;
+            width:250px;
+            height:200px;
+            margin-left: 20px;
+            border-radius:10px;
+
+        }
+        .img_trunguong img{
+            width:80px;
+            height:80px;
+            border-radius: 50%;
+            transition: 0.4s;
+            display: flex;
+            margin: 6px;
+            border: 2px solid black;
+        }
+        .img_trunguong img:hover{
+            transform: scale(1.1);
+        }
+        .haiphong img{
+            margin-top: 100px;
+            margin-left: -120px;
+        }
+        .tphochiminh{
+            margin-left:3px;
+        }
+        .hanoi img{
+            margin-left: 50px;
+            display: flex;
+        }
+        .danang img{
+            margin-top: 100px;
+            margin-left: -30px;
+
+        }
+        .hue img{
+            margin-left: -60px;
+        }
+        .bg_haiphong{
+            width: 100%;
+            height:1600px;
+            background: rgba(0, 0, 0, 0.6);
+            margin-top: -1600px;
+            display: flex;
+
+           
+            z-index: 2;
+            position: relative;
+            text-align: center;
+            justify-content: center;
+        }
+        .card_haiphong{
+            margin-top: 900px;
+        }
+        
+        .close_bg_haiphong{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            border: none;
+            background: black;
+           justify-self: center;
+            justify-content: center;
+            display: flex;
+            transition: 0.4s;
+            
+            
+
+        }
+        .card_haiphong img{
+            width:900px;
+            height:600px;
+
+        }
+        .close_bg_haiphong i{
+            font-size: 20px;
+            padding-top: 8px;
+            color:white;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            
+            transition: 0.4s;
+        }
+        .close_bg_haiphong:hover{
+            transform: scale(1.1);
+        }
+        .bg_haiphong.hide_haiphong{
+            visibility: hidden;
+            opacity: 0;
+        }  
+        .bg_danang{
+            width: 100%;
+            height:1600px;
+            background: rgba(0, 0, 0, 0.6);
+            margin-top: -1600px;
+            display: flex;
+
+           
+            z-index: 2;
+            position: relative;
+            text-align: center;
+            justify-content: center;
+        }
+        .card_danang{
+            margin-top: 900px;
+        }
+        
+        .close_bg_danang{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            border: none;
+            background: black;
+           justify-self: center;
+            justify-content: center;
+            display: flex;
+            transition: 0.4s;
+            
+            
+
+        }
+        .card_danang img{
+            width:900px;
+            height:600px;
+
+        }
+        .close_bg_danang i{
+            font-size: 20px;
+            padding-top: 8px;
+            color:white;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            
+            transition: 0.4s;
+        }
+        .close_bg_danang:hover{
+            transform: scale(1.1);
+        }
+        .bg_danang.hide_danang{
+            visibility: hidden;
+            opacity: 0;
+        }  
+        .bg_hue{
+            width: 100%;
+            height:1600px;
+            background: rgba(0, 0, 0, 0.6);
+            margin-top: -1600px;
+            display: flex;
+
+           
+            z-index: 2;
+            position: relative;
+            text-align: center;
+            justify-content: center;
+        }
+        .card_hue{
+            margin-top: 900px;
+        }
+        
+        .close_bg_hue{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            border: none;
+            background: black;
+           justify-self: center;
+            justify-content: center;
+            display: flex;
+            transition: 0.4s;
+            
+            
+
+        }
+        .card_hue img{
+            width:900px;
+            height:600px;
+
+        }
+        .close_bg_hue i{
+            font-size: 20px;
+            padding-top: 8px;
+            color:white;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            
+            transition: 0.4s;
+        }
+        .close_bg_hue:hover{
+            transform: scale(1.1);
+        }
+        .bg_hue.hide_hue{
+            visibility: hidden;
+            opacity: 0;
+        } 
+        .card_hue h1{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color:white;
+            margin-top: -10px;
+        }
+        .card_haiphong h1{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color:white;
+            margin-top: -10px;
+        }
+        .card_danang h1{
+             font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color:white;
+            margin-top: -10px;
+        }
+        .end_content{
+            width: 100%;
+            height:300px;
+            background: linear-gradient(150deg, rgb(33, 234, 7), rgb(4, 117, 17));
+            overflow: hidden;
+            margin-top: 500px;
+            box-shadow: rgb(0, 0, 0) 0 5px 15px;
+            
+        }
+        .text_end{
+            width:800px;
+            height:200px;
+            background: rgb(53, 130, 2);
+            margin-top: 50px;
+            margin-left: 30px;
+            border-radius: 20px;
+            box-shadow: rgba(0 , 0, 0, 0.6) 0 6px 10px;
+
+        }
+        .nguoi_lam{
+            display: flex;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 20px;
+            margin-left: 20px;
+
+        }
+        .nguoi_lam p{
+            color:#ccc;
+
+        }
+        .nguoi_lam img{
+            width:50px;
+            height:50px;
+            border-radius: 50%; 
+            margin-top: 5px;
+            margin-left: 20px;
+            border: 3px solid black;
+            transition: 0.2s;
+        }
+        .nguoi_lam img:hover{
+            transform: scale(3) ;
+        }
+        .text_end h3{
+            color:#ccc;
+            margin-left: 20px;
+
+        }
+        .text_end h2{
+            color:#ccc;
+            margin-left: 20px;
+            
+        }
+        .text_end a{
+            text-decoration: #12d8fa;
+            cursor: pointer;
+            padding-left: 500px;
+            display: flex;
+            margin-top: -40px;
+        }
+        .logo_end{
+            width:610px;
+            height:200px;
+            display: flex;
+            margin-left: 870px;
+            margin-top: -200px;
+            background: white;
+            border-radius: 20px;
+            box-shadow:rgba(0 , 0, 0, 0.6) 0 5px 10px;
+
+        }
+        .logo_end h1{
+            color:white;
+            background: linear-gradient(150deg, rgb(20, 105, 234), rgba(146, 4, 223, 0.992), rgba(234, 8, 250, 0.175));
+            height:40px;
+            font-size: 40px;
+            margin-left: 20px;
+            border-radius: 20px;
+            width:400px;
+            margin-top: 80px;
+            box-shadow: rgb(11, 114, 225) 0 20px 20px;
+        }
+        .logo_end p{
+            font-size: 30px;
+            margin-left:5px ;
+            margin-top: 90px;
+
+        }
+        .logo_end h2{
+            font-size: 40px;
+            background: linear-gradient(150deg, rgb(94, 235, 12), rgb(205, 231, 12), rgba(237, 133, 6, 0.967));
+            height:40px;
+            border-radius: 20px;
+            margin-top:80px;
+            width:300px;
+            box-shadow: rgb(201, 14, 73) 0 20px 20px;
+        }
+        .logo_end img{
+            margin-left: 40px;
+            height:80%;
+            margin-top: 10px;
+        }
+           
+    </style>
+
+</head>
+<body>
+    <div class = "content_head">
+        <div class = "Logo_web">
+            <h1>𝓝𝓰𝓱ệ 𝓽𝓱𝓾ậ𝓽</h1>
+            <p>&</p>
+            <h2>𝓥ă𝓷 𝓱ó𝓪</h2>
+        </div>
+        <div class = "page_content">
+            <button class = "btn_home">
+                <a href = "https://hunghoshino.github.io/nghethuat_vanhoa/">Trang chủ</a>
+            </button>
+            <button class = "btn_music">
+                <a href = "https://hunghoshino.github.io/nghethuat_vanhoa_amnhac/">ÂM nhạc</a>
+            </button>
+            <button class = "btn_movie">
+                <a href = "https://hunghoshino.github.io/nghethuat_vanhoa_bophim/">Bộ phim</a>
+            </button>
+            <button class = "btn_explore">
+                <a href = "https://hunghoshino.github.io/nghethuat_vanhoa_khampha/">Khám phá</a>
+            </button>
+        </div>
+
+    </div>
+    <div class = "content_body">
+        <div class = "khampha_text">
+            <h1>Khám phá</h1>
+        </div>
+        <div class = "gioithieu_website">
+            <h2>Website:</h2>
+            <div class = "nghethuat">
+                <h1>Nghệ thuật</h1>
+            </div>
+            <p>&</p>
+            <div class = "văn_hóa">
+                <h1>Văn hóa</h1>
+            </div>
+            <div class = "vănbản">
+                <p>Mục đích của việc làm ra website này là để giới thiệu vẻ đẹp văn hóa đặc sắc của Việt Nam thông qua những trang phim ảnh mang nét nghệ thuật hiện đại. Từ đó lan tỏa và kêt nối văn hóa nước nhà đi muôn nơi. </p>
+
+            </div>
+            
+        </div>
+    </div>
+    <div class = "content_body_city">
+        <div class = "capitan">
+            <h1>Thủ đô</h1>
+            <div class = "img_capitan">
+                <img src = "https://media.thuonghieucongluan.vn/uploads/2026/01/01/hanoi1-1675841234295735581532-1767258194.jpg">
+            </div>
+            <p>Hà Nội</p>
+        </div>
+        <div class = "hochiminh ">
+            <h1>Siêu đô thị</h1>
+            <div class = "img_hochiminh">
+                <img src = "https://media.thanhtra.com.vn/public/uploads/2025/06/07/6843d8c56303b8a48a07c15f.jpg?w=1600">
+            </div>
+            <p>Thành phố Hồ Chí Minh</p>
+        </div>
+        <div class = "trunguong ">
+            <h1>Thành phố thuộc Trung ương</h1>
+            <div class = "img_trunguong">
+                <div class = "hanoi">
+                    <img src = "https://media.thanhtra.com.vn/public/uploads/2025/06/07/6843d8c56303b8a48a07c15f.jpg?w=1600">
+                </div>
+                <div class = "tphochiminh">
+                     <img src = "https://media.thuonghieucongluan.vn/uploads/2026/01/01/hanoi1-1675841234295735581532-1767258194.jpg">
+                </div>
+                <div class =  "haiphong">
+                    <img src = "https://media.anhp.vn/files/2023/011594345150-hp%20(1).jpg">
+                </div>
+                <div class = "danang">
+                    <img src = "https://tourbanahills.vn/wp-content/uploads/2022/10/da-nang-ve-dem-di-dau1.jpg">
+                </div>
+                <div class = "hue">
+                    <img src = "https://brotherstravel.com.vn/wp-content/uploads/2023/04/huevedem-1.jpg">
+
+                </div>
+            
+            </div>
+            <ul>
+                <li>Hà Nội</li>
+                <li>TP Hồ Chí Minh</li>
+                <li>Hải Phòng</li>
+                <li>Đà Nẵng</li>
+                <li>Huế</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class = "bg_capitan hide_capitan">
+        <div class = "card_capitan">
+           <button class = "close_bg_capitan">
+              <i class='bx bx-x'></i>
+           </button>
+           <img src = "https://media.thuonghieucongluan.vn/uploads/2026/01/01/hanoi1-1675841234295735581532-1767258194.jpg"> 
+        </div>
+        
+    </div>
+    <div class = "bg_hochiminh hide_hochiminh">
+        <div class = "card_hochiminh">
+           <button class = "close_bg_hochiminh">
+              <i class='bx bx-x'></i>
+           </button>
+           <img src = "https://media.thanhtra.com.vn/public/uploads/2025/06/07/6843d8c56303b8a48a07c15f.jpg?w=1600"> 
+        </div>
+        
+    </div>
+    <div class = "bg_haiphong hide_haiphong">
+        <div class = "card_haiphong">
+           <button class = "close_bg_haiphong">
+              <i class='bx bx-x'></i>
+           </button>
+           <img src = "https://media.anhp.vn/files/2023/011594345150-hp%20(1).jpg"> 
+           <h1>Hải Phòng</h1>
+        </div>
+        
+    </div>
+    <div class = "bg_danang hide_danang">
+        <div class = "card_danang">
+           <button class = "close_bg_danang">
+              <i class='bx bx-x'></i>
+           </button>
+           <img src = "https://tourbanahills.vn/wp-content/uploads/2022/10/da-nang-ve-dem-di-dau1.jpg"> 
+           <h1>Đà Nẵng</h1>
+        </div>
+        
+    </div>
+     <div class = "bg_hue hide_hue">
+        <div class = "card_hue">
+           <button class = "close_bg_hue">
+              <i class='bx bx-x'></i>
+           </button>
+           <img src = "https://brotherstravel.com.vn/wp-content/uploads/2023/04/huevedem-1.jpg"> 
+           <h1>Huế</h1>
+        </div>
+        
+    </div>
+    <div class = "end_content">
+        <div class = "text_end">
+            <div class = "nguoi_lam">
+                <p>Người làm web: Hùng hoshino</p>
+                <img src = "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/d422861fded188c320f1690012ef5811~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=d04997b6&x-expires=1796115600&x-signature=qNkJOSckMFrK4JU0Jh5Uk7poH6w%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3">
+                
+
+            </div>
+            <h3>Lên ý tưởng: Vào ngày 27/11/2026</h3>
+            <h2>Tìm hiểu thêm về văn hóa tại các website :</h2>
+            <a href = " http://www.ichlinks.com/">  http://www.ichlinks.com/</a>
+        </div>
+        <div class = "logo_end">
+            <h1> Nghệ thuật</h1>
+            <p>&</p>
+            <h2>Văn hóa</h2>
+            <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLZsiL3f9ltxNLgRJsuO2mCZJExtft4USmHxqcUfCvnA&s=10">
+    </div>
+    
+    <script>
+        var capitan = document.querySelector('.bg_capitan')
+        var open_capitan = document.querySelector('.img_capitan img')
+        var close_capitan = document.querySelector('.close_bg_capitan')
+        var hochiminh = document.querySelector('.bg_hochiminh')
+        var open_hochiminh = document.querySelector('.img_hochiminh img')
+        var close_hochiminh = document.querySelector('.close_bg_hochiminh')
+        var haiphong = document.querySelector('.bg_haiphong')
+        var open_haiphong = document.querySelector('.haiphong img')
+        var close_haiphong = document.querySelector('.close_bg_haiphong')
+        var danang = document.querySelector('.bg_danang')
+        var open_danang = document.querySelector('.danang img')
+        var close_danang = document.querySelector('.close_bg_danang')
+        var hue = document.querySelector('.bg_hue')
+        var open_hue = document.querySelector('.hue img')
+        var close_hue = document.querySelector('.close_bg_hue')
+        function open_bg_capitan(){
+            capitan.classList.toggle('hide_capitan')
+        }
+        open_capitan.addEventListener('click', open_bg_capitan)
+        function close_bg_capitan1(){
+            capitan.classList.toggle('hide_capitan')
+        }
+        close_capitan.addEventListener('click', close_bg_capitan1)
+        function open_bg_hochiminh(){
+            hochiminh.classList.toggle('hide_hochiminh')
+        }
+        open_hochiminh.addEventListener('click', open_bg_hochiminh)
+        function close_bg_hochiminh(){
+            hochiminh.classList.toggle('hide_hochiminh')
+            
+        }
+        close_hochiminh.addEventListener('click', close_bg_hochiminh)
+        function open_bg_haiphong(){
+            haiphong.classList.toggle('hide_haiphong')
+        }
+        open_haiphong.addEventListener('click', open_bg_haiphong)
+        function close_bg_haiphong(){
+            haiphong.classList.toggle('hide_haiphong')
+        }
+        close_haiphong.addEventListener('click', close_bg_haiphong)
+        function open_bg_danang(){
+            danang.classList.toggle('hide_danang')
+        }
+        open_danang.addEventListener('click', open_bg_danang)
+        function close_bg_danang(){
+            danang.classList.toggle('hide_danang')
+        }
+        close_danang.addEventListener('click', close_bg_danang)
+        function open_bg_hue(){
+            hue.classList.toggle('hide_hue')
+
+        }
+        open_hue.addEventListener('click', open_bg_hue)
+        function close_bg_hue(){
+            hue.classList.toggle('hide_hue')
+        }
+        close_hue.addEventListener('click', close_bg_hue)
+        
+    </script>
+    
+</body>
+</html>
